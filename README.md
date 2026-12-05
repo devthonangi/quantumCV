@@ -20,7 +20,6 @@ To test a trainable and faster setup, I built a controlled PyTorch experiment on
 
 Even with **16x fewer bottleneck weights**, the hybrid quantum model matched and slightly outperformed the classical bottleneck while converging much faster on Epoch 1 (`87.34%` vs. `39.26%`). An open question from this test is separating how much of the gain comes from quantum entanglement versus compact parameter regularization.
 
-Alongside gate-based neural network layers (Paper 1), the other main side of quantum computer vision is discrete optimization. For example, **QuCOOP (CVPR 2025)** iteratively approximates non-quadratic 3D point cloud matching and alignment losses into local binary QUBO problems solvable via quantum annealing.
 
 ## 4. Files and How to Run
 - `quantum_layer.py`: 4-qubit PyTorch layer (`FourQubitLayer`)
